@@ -1,0 +1,3 @@
+- het doel van het spel;
+- de fictieve spelwereld;
+- de belangrijkste gameplay.
